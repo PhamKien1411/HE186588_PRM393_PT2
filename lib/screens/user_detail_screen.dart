@@ -22,9 +22,6 @@ class UserDetailScreen extends StatelessWidget {
           foregroundColor: Colors.white,
           elevation: 0
         ),
-
-
-
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(20),

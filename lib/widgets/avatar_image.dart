@@ -42,7 +42,6 @@ class _AvatarPlaceholder extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Không tải network/asset tuỳ ý trong widget test; avatar string vẫn lưu trong model.
     return Container(
       width: radius * 2,
       height: radius * 2,
