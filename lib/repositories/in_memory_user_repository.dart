@@ -3,18 +3,6 @@ import 'user_repository.dart';
 
 class InMemoryUserRepository implements UserRepository {
   final List<UserModel> _users = <UserModel>[
-    // const UserModel(
-    //     id: 1,
-    //     fullName: 'Nguyễn Văn A',
-    //     email: 'vana@fpt.edu.vn',
-    //     avatar: 'assets/default_avatar.jpg'
-    // ),
-    // const UserModel(
-    //     id: 2,
-    //     fullName: 'Trần Thị B',
-    //     email: 'thib@fpt.edu.vn',
-    //     avatar: 'assets/default_avatar.jpg'
-    // ),
   ];
 
   @override
