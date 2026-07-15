@@ -14,7 +14,17 @@ class UserDetailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('User Detail')),
+        backgroundColor: Colors.grey[50],
+        appBar: AppBar(
+          title: const Text('User Profile', style: TextStyle(fontWeight: FontWeight.bold)),
+          centerTitle: true,
+          backgroundColor: Colors.indigo,
+          foregroundColor: Colors.white,
+          elevation: 0
+        ),
+
+
+
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(20),

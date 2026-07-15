@@ -34,7 +34,17 @@ class _UserListScreenState extends ConsumerState<UserListScreen> {
     final state = ref.watch(userViewModelProvider);
 
     return Scaffold(
-      appBar: AppBar(title: const Text('User Manager')),
+      backgroundColor: Colors.grey[50], // Nền xám nhạt sang trọng
+      appBar: AppBar(
+        title: const Text(
+            'User Manager',
+            style: TextStyle(fontWeight: FontWeight.bold, letterSpacing: 0.5)
+        ),
+        centerTitle: true,
+        backgroundColor: Colors.indigo,
+        foregroundColor: Colors.white,
+        elevation: 0,
+      ),
       body: SafeArea(
         child: LayoutBuilder(
           builder: (context, constraints) {
